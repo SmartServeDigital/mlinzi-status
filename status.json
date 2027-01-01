@@ -1,19 +1,19 @@
 {
-  "updated_utc": "2026-12-31T00:20+00:00",
-  "data_through": "2026-12-30",
+  "updated_utc": "2027-01-01T00:20+00:00",
+  "data_through": "2026-12-31",
   "coins_invested": 0,
   "target_invested_pct": 0.0,
   "shield_on_since": "2026-10-14",
   "coins": {
     "BTC": {
-      "price": 49999.98,
-      "change_30d_pct": -16.1,
+      "price": 49382.95,
+      "change_30d_pct": -17.3,
       "above_200d": false,
       "invested": false,
       "weight": 0.0,
       "since": "2026-10-14",
       "trigger": 75867.59,
-      "trigger_pct": 51.7,
+      "trigger_pct": 53.6,
       "events": [
         {
           "date": "2026-10-14",
@@ -22,14 +22,14 @@
       ]
     },
     "ETH": {
-      "price": 1596.18,
-      "change_30d_pct": -4.2,
+      "price": 1599.62,
+      "change_30d_pct": -3.8,
       "above_200d": false,
       "invested": false,
       "weight": 0.0,
       "since": "2026-10-08",
       "trigger": 2240.24,
-      "trigger_pct": 40.4,
+      "trigger_pct": 40.0,
       "events": [
         {
           "date": "2026-10-08",
@@ -38,14 +38,14 @@
       ]
     },
     "SOL": {
-      "price": 60.4,
-      "change_30d_pct": -16.8,
+      "price": 59.81,
+      "change_30d_pct": -17.5,
       "above_200d": false,
       "invested": false,
       "weight": 0.0,
       "since": "2026-10-08",
-      "trigger": 90.13,
-      "trigger_pct": 49.2,
+      "trigger": 89.81,
+      "trigger_pct": 50.2,
       "events": [
         {
           "date": "2026-10-08",
@@ -54,14 +54,14 @@
       ]
     },
     "BNB": {
-      "price": 463.7,
-      "change_30d_pct": -16.4,
+      "price": 463.6,
+      "change_30d_pct": -18.1,
       "above_200d": false,
       "invested": false,
       "weight": 0.0,
       "since": "2026-10-08",
       "trigger": 696.2,
-      "trigger_pct": 50.1,
+      "trigger_pct": 50.2,
       "events": [
         {
           "date": "2026-10-08",
@@ -70,14 +70,14 @@
       ]
     },
     "XRP": {
-      "price": 0.7571,
-      "change_30d_pct": -19.7,
+      "price": 0.7398,
+      "change_30d_pct": -21.9,
       "above_200d": false,
       "invested": false,
       "weight": 0.0,
       "since": "2026-10-08",
-      "trigger": 1.179,
-      "trigger_pct": 55.7,
+      "trigger": 1.164,
+      "trigger_pct": 57.3,
       "events": [
         {
           "date": "2026-10-08",
@@ -86,14 +86,14 @@
       ]
     },
     "ADA": {
-      "price": 0.1266,
-      "change_30d_pct": -14.1,
+      "price": 0.1247,
+      "change_30d_pct": -16.0,
       "above_200d": false,
       "invested": false,
       "weight": 0.0,
       "since": "2026-10-14",
-      "trigger": 0.1841,
-      "trigger_pct": 45.4,
+      "trigger": 0.1820775,
+      "trigger_pct": 46.0,
       "events": [
         {
           "date": "2026-10-14",
@@ -102,14 +102,14 @@
       ]
     },
     "DOGE": {
-      "price": 0.04704,
-      "change_30d_pct": -20.7,
+      "price": 0.04614,
+      "change_30d_pct": -21.4,
       "above_200d": false,
       "invested": false,
       "weight": 0.0,
       "since": "2026-10-08",
-      "trigger": 0.07310505,
-      "trigger_pct": 55.4,
+      "trigger": 0.0728913,
+      "trigger_pct": 58.0,
       "events": [
         {
           "date": "2026-10-08",
@@ -118,14 +118,14 @@
       ]
     },
     "LTC": {
-      "price": 40.19,
-      "change_30d_pct": -8.4,
+      "price": 40.0,
+      "change_30d_pct": -6.7,
       "above_200d": false,
       "invested": false,
       "weight": 0.0,
       "since": "2026-10-12",
-      "trigger": 52.6,
-      "trigger_pct": 30.9,
+      "trigger": 52.18,
+      "trigger_pct": 30.4,
       "events": [
         {
           "date": "2026-10-12",
@@ -612,6 +612,13 @@
         "deposited": 90.0,
         "value": 90.0,
         "buy_hold": 79.31,
+        "invested_pct": 0.0
+      },
+      {
+        "date": "2026-12-31",
+        "deposited": 90.0,
+        "value": 90.0,
+        "buy_hold": 78.52,
         "invested_pct": 0.0
       }
     ]
